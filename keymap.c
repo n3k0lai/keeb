@@ -1,9 +1,6 @@
 #include QMK_KEYBOARD_H
-//
-//
-//
+#include "lib/layer.h"
 
-enum layer_codes {BASE = 0, NUMERIC = 1, UTIL = 2, GAMING = 3 };
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
 [BASE] = LAYOUT_split_3x6_3(
@@ -19,10 +16,10 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                                _______, _______, _______,     _______, _______, _______),
 
 [UTIL] = LAYOUT_split_3x6_3(
-    QK_BOOT, _______, _______, _______, _______, _______,     RGB_VAI, RGB_HUI, RGB_SAI, RGB_MOD, RGB_TOG, _______,
-    EE_CLR,  _______, _______, _______, _______, _______,     RGB_VAD, RGB_HUD, RGB_SAD, RGB_RMOD, CK_TOGG, _______,
-    _______, _______, _______, _______, _______, _______,     _______, _______, _______, _______, _______, _______,
-                               _______, _______, _______,     _______, _______, _______)
+    QK_BOOT, _______, _______, _______, _______, _______,     RM_VALU, RM_HUEU, RM_SATU, RM_NEXT,  RM_TOGG, _______,
+    EE_CLR,  _______, _______, _______, _______, _______,     RM_VALD, RM_HUED, RM_SATD, RM_PREV,  CK_TOGG, _______,
+    _______, _______, _______, _______, _______, _______,     _______, _______, _______, _______,  _______, _______,
+                               MS_BTN2, MS_BTN3, MS_BTN1,     MS_BTN1, _______, MS_BTN2)
 
 };
 
